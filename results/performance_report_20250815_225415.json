@@ -1,0 +1,18 @@
+{
+  "benchmark_metadata": {
+    "timestamp": "2025-08-15T22:54:15.948199",
+    "system_info": {
+      "cpu_count": 8,
+      "memory_gb": 8.0,
+      "python_version": "2.3.1",
+      "pandas_version": "2.3.1",
+      "polars_version": "1.32.3",
+      "timestamp": "2025-08-15T22:54:13.257914"
+    },
+    "polars_available": true,
+    "total_tests": 216,
+    "datasets_tested": 3,
+    "operations_tested": 8
+  },
+  "performance_summary": {
+    

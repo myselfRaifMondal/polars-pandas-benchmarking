@@ -1,0 +1,20 @@
+Collecting pytest
+  Downloading pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+Collecting pytest-benchmark
+  Downloading pytest_benchmark-5.1.0-py3-none-any.whl.metadata (25 kB)
+Collecting iniconfig>=1 (from pytest)
+  Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+Requirement already satisfied: packaging>=20 in ./env/lib/python3.13/site-packages (from pytest) (25.0)
+Collecting pluggy<2,>=1.5 (from pytest)
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Requirement already satisfied: pygments>=2.7.2 in ./env/lib/python3.13/site-packages (from pytest) (2.19.2)
+Collecting py-cpuinfo (from pytest-benchmark)
+  Downloading py_cpuinfo-9.0.0-py3-none-any.whl.metadata (794 bytes)
+Downloading pytest-8.4.1-py3-none-any.whl (365 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading pytest_benchmark-5.1.0-py3-none-any.whl (44 kB)
+Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+Downloading py_cpuinfo-9.0.0-py3-none-any.whl (22 kB)
+Installing collected packages: py-cpuinfo, pluggy, iniconfig, pytest, pytest-benchmark
+
+Successfully installed iniconfig-2.1.0 pluggy-1.6.0 py-cpuinfo-9.0.0 pytest-8.4.1 pytest-benchmark-5.1.0
